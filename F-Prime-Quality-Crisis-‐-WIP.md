@@ -10,5 +10,10 @@ After acceptance of a ticket into fprime via the CCB, the F Prime development te
 
 **Compounding factors:**
 1. Constrained development resources
-2. Pressure from contributing parties
+2. Pressure from contributing parties and users
 3. AI disparity
+
+## Solution
+
+We need to have the ability to accept, but document, the quality of contributions. 
+
